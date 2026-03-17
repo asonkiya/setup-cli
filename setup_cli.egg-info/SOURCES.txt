@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+setup_cli/__init__.py
+setup_cli/cli.py
+setup_cli/planner.py
+setup_cli/utils.py
+setup_cli.egg-info/PKG-INFO
+setup_cli.egg-info/SOURCES.txt
+setup_cli.egg-info/dependency_links.txt
+setup_cli.egg-info/entry_points.txt
+setup_cli.egg-info/requires.txt
+setup_cli.egg-info/top_level.txt
